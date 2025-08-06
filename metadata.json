@@ -1,0 +1,5 @@
+{
+  "name": "GadetQuiz AI",
+  "description": "An intelligent English quiz application that generates dynamic grammar, vocabulary, and reading comprehension questions using AI. Choose a category and test your skills with fresh challenges every time.",
+  "requestFramePermissions": []
+}
